@@ -9,8 +9,8 @@ var ScoreStudentModule01 = 200;
 var score_student_module01 = 300;
 console.log(scoreStudentModule01)
 // gaboleh ambigu
-var street_name = "Bung Karno"
-console.log(street_name)
+var nama_jalan = "Bung Karnsssdsdsdso"
+console.log(nama_jalan)
 
 
 // nama variable boleh di duplikat ?
