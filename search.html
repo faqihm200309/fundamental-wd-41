@@ -1,0 +1,19 @@
+<script>
+  const productsName = ["indomie goreng", "pepsodent", "cheetos", "oatside"];
+  const productPrice = [3100, 19000, 11000, 9800];
+  const productStock = [200, 125, 300, 100];
+
+  const pickUrProduct = prompt(
+    "Pilih produk yang ingin Anda pesan:\n- " + productsName.join("\n- "),
+  ).toLowerCase();
+
+  if (productsName.includes(pickUrProduct)) {
+    let index = productsName.indexOf(pickUrProduct);
+
+    alert(
+      `Selamat, Anda berhasil membeli ${productsName[index]}!\nTotal yang harus dibayar: Rp${productPrice[index]}`,
+    );
+  } else {
+    alert("Maaf, produk tidak ditemukan." );
+  }
+</script>
