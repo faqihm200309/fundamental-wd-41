@@ -1,0 +1,32 @@
+<script>
+  class Product {
+    constructor(name, price, stock) {
+      this.name = name;
+      this.price = price;
+      this.stock = stock;
+    }
+  }
+
+  const products = [
+    new Product("indomie", 3100, 10),
+    new Product("sarimi", 2100, 20),
+    new Product("ultra milk", 4100, 40),
+  ];
+
+  let printProducts = "";
+
+  products.forEach((value, index) => {
+    printProducts += `${index + 1}. ${value?.name}: Rp.${value?.price} (Stock: ${value?.stock})\n`;
+  });
+
+  do {
+    var selectedProduct = prompt(`${printProducts}\nSelect product to buy:`);
+    
+    if (selectedProduct < 1 || selectedProduct > products.length) {
+      alert("error");
+    } else {
+      const item = products[selectedProduct - 1];
+      alert(`Total nilai stok ${item.name} = Rp.${item.price * item.stock}`);                                                   
+    }
+  } while (selectedProduct < 1 || selectedProduct > products.length );
+</script>
