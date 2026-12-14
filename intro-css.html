@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      p {
+        padding: 10px;
+      }
+      #title-01 {
+        color: red;
+      }
+    </style>
+    <link rel="stylesheet" href="intro.css" />
+  </head>
+  <body id="body">
+    <!-- inline style -->
+    <h1 style="color: green; text-align: center">Purwadhika school</h1>
+
+    <p id="title-01">
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eligendi
+      consequuntur praesentium, vel, aspernatur eaque debitis odio, repudiandae
+      eius vero tenetur sapiente totam cum ex incidunt aliquid nemo esse! Nam,
+      debitis!
+    </p>
+
+    <p class="title-02">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam ullam
+      obcaecati itaque numquam quos cumque facilis animi vitae nobis aliquid
+      adipisci libero, consequuntur commodi iusto hic aperiam dicta amet
+      molestiae.
+    </p>
+    <button id="klik">Klik disini</button>
+  </body>
+  <script>
+    const button = document.getElementById("klik");
+    const body = document.getElementById("body");
+    button.onclick = () => {
+      const randomColor = `rgb(
+    ${Math.floor(Math.random() * 256)},
+    ${Math.floor(Math.random() * 256)},
+    ${Math.floor(Math.random() * 256)}
+  )`;
+
+      body.style.backgroundColor = randomColor;
+    };
+  </script>
+</html>
